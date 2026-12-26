@@ -1,0 +1,101 @@
+
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "rollNumber": "CS001",
+      "department": "CSE",
+      "semester": 1,
+      "marks": 92
+    },
+    {
+      "id": 2,
+      "name": "Priya Singh",
+      "rollNumber": "EC002",
+      "department": "ECE",
+      "semester": 1,
+      "marks": 85
+    },
+    {
+      "id": 3,
+      "name": "Rohan Kumar",
+      "rollNumber": "EE003",
+      "department": "EEE",
+      "semester": 1,
+      "marks": 35
+    },
+    {
+      "id": 4,
+      "name": "Neha Kapoor",
+      "rollNumber": "ME004",
+      "department": "MECH",
+      "semester": 2,
+      "marks": 72
+    },
+    {
+      "id": 5,
+      "name": "Vikash Dubey",
+      "rollNumber": "CV005",
+      "department": "CIVIL",
+      "semester": 2,
+      "marks": 38
+    },
+    {
+      "id": 6,
+      "name": "Ananya Rao",
+      "rollNumber": "CS006",
+      "department": "CSE",
+      "semester": 2,
+      "marks": 88
+    },
+    {
+      "id": 7,
+      "name": "Rahul Verma",
+      "rollNumber": "EC007",
+      "department": "ECE",
+      "semester": 3,
+      "marks": 76
+    },
+    {
+      "id": 8,
+      "name": "Meera Das",
+      "rollNumber": "EE008",
+      "department": "EEE",
+      "semester": 3,
+      "marks": 81
+    },
+    {
+      "id": 9,
+      "name": "Karan Patel",
+      "rollNumber": "ME009",
+      "department": "MECH",
+      "semester": 3,
+      "marks": 66
+    },
+    {
+      "id": 10,
+      "name": "Sneha Reddy",
+      "rollNumber": "CV010",
+      "department": "CIVIL",
+      "semester": 4,
+      "marks": 74
+    },
+    {
+      "id": 11,
+      "name": "Ishita Nair",
+      "rollNumber": "CS011",
+      "department": "CSE",
+      "semester": 4,
+      "marks": 95
+    },
+    {
+      "id": 12,
+      "name": "Arjun Mehta",
+      "rollNumber": "EC012",
+      "department": "ECE",
+      "semester": 4,
+      "marks": 32
+    }
+  ]
+}
